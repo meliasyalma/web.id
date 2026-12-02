@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Syalma | Syalma Deswati Amelya</title>
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= A. NAVBAR ================= -->
+    <header id="syalma_header">
+        <div class="syalma_container syalma_nav_wrapper">
+            <a href="#syalma_home" class="syalma_logo" onclick="closeServiceDetailPage()">
+                <span class="syalma_logo_icon"><i class="fa-solid fa-terminal"></i></span>
+                <span class="syalma_logo_text">Web<span>.Portofolio</span></span>
+            </a>
+
+            <div class="syalma_nav_right">
+                <nav id="syalma_navbar">
+                    <ul class="syalma_menu">
+                        <li><a href="#syalma_home" class="syalma_nav_link syalma_active">Home</a></li>
+                        <li><a href="#syalma_features" class="syalma_nav_link">Features</a></li>
+                        <li><a href="#syalma_about" class="syalma_nav_link">About</a></li>
+                        <li><a href="#syalma_skills" class="syalma_nav_link">Skills</a></li>
+                        <li><a href="#syalma_portfolio" class="syalma_nav_link">Portofolio</a></li>
+                        <li><a href="#syalma_testimonials" class="syalma_nav_link">Testimoni</a></li>
+                    </ul>
+                </nav>
+
+                <button class="syalma_theme_btn" id="syalma_theme_toggle" aria-label="Ganti Mode Tema" title="Ganti Mode Gelap / Terang">
+                    <i class="fa-solid fa-moon" id="syalma_theme_icon"></i>
+                </button>
+
+                <button class="syalma_hamburger" id="syalma_hamburger_btn" aria-label="Buka Menu Navigasi">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= KONTEN UTAMA PORTOFOLIO ================= -->
+    <main id="syalma_main_content">
+
+        <!-- ================= B. HERO SECTION ================= -->
+        <section id="syalma_home" class="syalma_hero">
+            <div class="syalma_hero_dots"></div>
+            <div class="syalma_orb_1"></div>
+            <div class="syalma_orb_2"></div>
+
+            <div class="syalma_container syalma_hero_grid">
+                <div class="syalma_hero_content">
+                    <div class="syalma_status_badge">
+                        <span class="syalma_status_dot"></span>
+                        <span>Terbuka untuk Kolaborasi & Proyek</span>
+                    </div>
+                    <p class="syalma_greeting">Halo, saya</p>
+                    <h1 class="syalma_hero_title">Syalma <span>Deswati Amelya</span></h1>
+                    <p class="syalma_hero_role" id="syalma_role_badge" title="Klik untuk beralih peran">
+                        <span id="syalma_typing_role">Pengembang Web Junior</span><span class="syalma_cursor">_</span>
+                    </p>
+                    <p class="syalma_hero_desc">
+                        Membangun website modern, responsif, dan estetis dengan sentuhan desain UI/UX yang berfokus pada kenyamanan serta kemudahan pengalaman pengguna.
+                    </p>
+                    <div class="syalma_hero_buttons">
+                        <a href="#syalma_portfolio" class="syalma_btn syalma_btn_primary">
+                            <i class="fa-solid fa-layer-group"></i> Lihat Portofolio
+                        </a>
+                        <button type="button" class="syalma_btn syalma_btn_outline" onclick="openSyalmaContactModal()">
+                            <i class="fa-solid fa-paper-plane"></i> Hubungi Saya
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ilustrasi Hero Interaktif (Creative Hub & UI Artboard) -->
+                <div class="syalma_hero_visual" id="syalma_hero_parallax" title="Gerakkan kursor atau klik ilustrasi">
+                    <div class="syalma_hero_illustration" id="syalma_hero_svg_box">
+                        <svg viewBox="0 0 500 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Ambient Backdrop -->
+                            <circle cx="250" cy="190" r="145" fill="#CCFBF1" opacity="0.75"/>
+                            
+                            <!-- Orbiting Dashed Ring -->
+                            <g class="syalma_orbit_ring">
+                                <circle cx="250" cy="190" r="168" stroke="#0D9488" stroke-width="2" stroke-dasharray="10 10" opacity="0.45"/>
+                                <circle cx="250" cy="22" r="7" fill="#10B981"/>
+                                <circle cx="250" cy="358" r="7" fill="#0D9488"/>
+                            </g>
+
+                            <!-- Main Center Creative Artboard Card -->
+                            <rect x="130" y="64" width="240" height="236" rx="24" fill="#0F172A" stroke="#2DD4BF" stroke-width="2.5"/>
+                            
+                            <!-- Artboard Top Header -->
+                            <circle cx="154" cy="88" r="5" fill="#F43F5E"/>
+                            <circle cx="170" cy="88" r="5" fill="#FBBF24"/>
+                            <circle cx="186" cy="88" r="5" fill="#34D399"/>
+                            <rect x="278" y="81" width="70" height="14" rx="7" fill="#1E293B"/>
+                            <circle cx="290" cy="88" r="4" fill="#2DD4BF"/>
+                            <rect x="299" y="86" width="38" height="4" rx="2" fill="#94A3B8"/>
+
+                            <!-- Interactive Code & Component Canvas -->
+                            <rect x="150" y="110" width="200" height="84" rx="14" fill="#1E293B"/>
+                            <path d="M225 140L208 152L225 164" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M275 140L292 152L275 164" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="256" y1="135" x2="244" y2="169" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+
+                            <!-- Bottom Component Blocks -->
+                            <rect x="150" y="206" width="94" height="72" rx="12" fill="#0D9488"/>
+                            <circle cx="174" cy="228" r="10" fill="#CCFBF1"/>
+                            <rect x="164" y="246" width="64" height="6" rx="3" fill="#FFFFFF"/>
+                            <rect x="164" y="258" width="44" height="6" rx="3" fill="#99F6E4"/>
+
+                            <rect x="256" y="206" width="94" height="72" rx="12" fill="#1E293B"/>
+                            <rect x="270" y="222" width="66" height="8" rx="4" fill="#2DD4BF"/>
+                            <rect x="270" y="238" width="48" height="8" rx="4" fill="#34D399"/>
+                            <rect x="270" y="254" width="56" height="8" rx="4" fill="#38BDF8"/>
+
+                            <!-- Floating Orbiting Card 1: Figma Design Node (Top Left) -->
+                            <g class="syalma_float_slow">
+                                <rect x="34" y="62" width="128" height="86" rx="16" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+                                <circle cx="58" cy="88" r="12" fill="#CCFBF1"/>
+                                <path d="M54 88L57 91L63 84" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <rect x="78" y="81" width="66" height="7" rx="3.5" fill="#0F172A"/>
+                                <rect x="78" y="93" width="44" height="6" rx="3" fill="#0D9488"/>
+                                <rect x="48" y="114" width="98" height="16" rx="8" fill="#F0FDFA"/>
+                                <text x="64" y="125" fill="#0F766E" font-family="sans-serif" font-size="9.5" font-weight="bold">UI/UX Sistem</text>
+                            </g>
+
+                            <!-- Floating Orbiting Card 2: Mobile Wireframe (Bottom Left) -->
+                            <g class="syalma_float_fast">
+                                <rect x="52" y="218" width="110" height="114" rx="18" fill="#FFFFFF" stroke="#10B981" stroke-width="2.5"/>
+                                <rect x="92" y="227" width="30" height="4" rx="2" fill="#CBD5E1"/>
+                                <rect x="66" y="240" width="82" height="36" rx="8" fill="#D1FAE5"/>
+                                <circle cx="84" cy="258" r="8" fill="#10B981"/>
+                                <rect x="98" y="252" width="38" height="5" rx="2.5" fill="#065F46"/>
+                                <rect x="98" y="261" width="26" height="5" rx="2.5" fill="#059669"/>
+                                <rect x="66" y="284" width="82" height="10" rx="5" fill="#E2E8F0"/>
+                                <rect x="66" y="300" width="56" height="10" rx="5" fill="#0D9488"/>
+                            </g>
+
+                            <!-- Floating Orbiting Card 3: Responsive Badge (Top Right) -->
+                            <g class="syalma_float_fast">
+                                <rect x="334" y="48" width="134" height="74" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="2.5"/>
+                                <circle cx="362" cy="85" r="16" fill="#10B981" opacity="0.22"/>
+                                <path d="M356 86L361 91L370 80" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                <text x="386" y="81" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">100% UI</text>
+                                <text x="386" y="96" fill="#2DD4BF" font-family="monospace" font-size="10">Responsif</text>
+                            </g>
+
+                            <!-- Floating Orbiting Card 4: Clean Code Terminal (Bottom Right) -->
+                            <g class="syalma_float_slow">
+                                <rect x="326" y="232" width="144" height="86" rx="16" fill="#0F172A" stroke="#2DD4BF" stroke-width="2.5"/>
+                                <text x="342" y="258" fill="#34D399" font-family="monospace" font-size="11" font-weight="bold">&lt;Syalma /&gt;</text>
+                                <rect x="342" y="269" width="96" height="6" rx="3" fill="#0D9488"/>
+                                <rect x="342" y="281" width="112" height="6" rx="3" fill="#2DD4BF" opacity="0.85"/>
+                                <rect x="342" y="293" width="74" height="6" rx="3" fill="#38BDF8" opacity="0.75"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= C. FEATURE SECTION (KEUNGGULAN LAYANAN) ================= -->
+        <section id="syalma_features" class="syalma_section">
+            <div class="syalma_container">
+                <div class="text-center mb-5">
+                    <span class="syalma_section_tag">Keunggulan Layanan</span>
+                    <h2 class="syalma_section_title">Mengapa Bekerja Sama Dengan Saya</h2>
+                    <div class="syalma_title_line mx-auto"></div>
+                </div>
+                
+                <div class="row g-4 justify-content-center">
+                    <!-- Layanan 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_feature_card" onclick="openServiceDetailPage('responsive')">
+                            <div>
+                                <div class="syalma_feature_icon_wrapper">
+                                    <i class="fa-solid fa-mobile-screen-button"></i>
+                                </div>
+                                <h3 class="syalma_feature_title">Desain Responsif</h3>
+                                <p class="syalma_feature_desc">Tampilan website yang fleksibel dan menyesuaikan secara presisi di berbagai perangkat, mulai dari ponsel pintar hingga layar desktop lebar.</p>
+                            </div>
+                            <span class="syalma_feature_cta">Lihat Detail Layanan <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <!-- Layanan 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_feature_card" onclick="openServiceDetailPage('cleancode')">
+                            <div>
+                                <div class="syalma_feature_icon_wrapper">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+                                <h3 class="syalma_feature_title">Kode Bersih & Terstruktur</h3>
+                                <p class="syalma_feature_desc">Penulisan kode yang rapi, terstruktur, dan ringan sehingga mudah dikembangkan serta dipelihara dalam jangka panjang.</p>
+                            </div>
+                            <span class="syalma_feature_cta">Lihat Detail Layanan <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <!-- Layanan 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_feature_card" onclick="openServiceDetailPage('uiux')">
+                            <div>
+                                <div class="syalma_feature_icon_wrapper">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                </div>
+                                <h3 class="syalma_feature_title">Desain UI/UX Kreatif</h3>
+                                <p class="syalma_feature_desc">Perancangan antarmuka modern yang estetis, intuitif, dan dirancang khusus untuk meningkatkan kenyamanan pengunjung website.</p>
+                            </div>
+                            <span class="syalma_feature_cta">Lihat Detail Layanan <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <!-- Layanan 4 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_feature_card" onclick="openServiceDetailPage('performance')">
+                            <div>
+                                <div class="syalma_feature_icon_wrapper">
+                                    <i class="fa-solid fa-gauge-high"></i>
+                                </div>
+                                <h3 class="syalma_feature_title">Optimasi Kecepatan Web</h3>
+                                <p class="syalma_feature_desc">Pemuatan halaman yang cepat dengan aset terkompresi dan struktur script efisien agar pengunjung tidak menunggu lama.</p>
+                            </div>
+                            <span class="syalma_feature_cta">Lihat Detail Layanan <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <!-- Layanan 5 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_feature_card" onclick="openServiceDetailPage('webapp')">
+                            <div>
+                                <div class="syalma_feature_icon_wrapper">
+                                    <i class="fa-solid fa-database"></i>
+                                </div>
+                                <h3 class="syalma_feature_title">Aplikasi Web Dinamis</h3>
+                                <p class="syalma_feature_desc">Pengembangan sistem informasi berbasis web dengan integrasi basis data untuk membantu digitalisasi bisnis maupun UMKM.</p>
+                            </div>
+                            <span class="syalma_feature_cta">Lihat Detail Layanan <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <!-- Layanan 6 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_feature_card" onclick="openServiceDetailPage('branding')">
+                            <div>
+                                <div class="syalma_feature_icon_wrapper">
+                                    <i class="fa-solid fa-palette"></i>
+                                </div>
+                                <h3 class="syalma_feature_title">Identitas Visual & Prototipe</h3>
+                                <p class="syalma_feature_desc">Pembuatan wireframe interaktif, sistem warna, serta aset grafis digital yang selaras dengan karakter merek Anda.</p>
+                            </div>
+                            <span class="syalma_feature_cta">Lihat Detail Layanan <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= D. ABOUT SECTION ================= -->
+        <section id="syalma_about" class="syalma_section syalma_section_alt">
+            <div class="syalma_container syalma_about_grid">
+                <div class="syalma_about_text">
+                    <span class="syalma_section_tag">Profil Singkat</span>
+                    <h2 class="syalma_section_title">Tentang Saya</h2>
+                    <div class="syalma_title_line"></div>
+                    <p class="syalma_about_desc">
+                        Saya adalah mahasiswa <strong>Teknik Informatika</strong> yang memiliki minat mendalam dalam pengembangan web, desain UI/UX, dan media digital kreatif. Saya senang menerjemahkan ide menjadi situs web yang fungsional, responsif, dan menarik secara visual menggunakan teknologi web modern.
+                    </p>
+
+                    <div class="syalma_about_info">
+                        <div class="syalma_info_item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Tasikmalaya, Indonesia</span>
+                        </div>
+                        <div class="syalma_info_item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>syalmamelya@gmail.com</span>
+                        </div>
+                        <div class="syalma_info_item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>S1 Teknik Informatika</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="syalma_about_photo_wrapper">
+                    <div class="syalma_photo_card">
+                        <img 
+                            src="gambar/gambar1.jfif" 
+                            onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Syalma+Deswati&background=0D9488&color=fff&size=400&font-size=0.35';"
+                            alt="Foto Profil Syalma Deswati Amelya" 
+                            class="syalma_profile_img"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= E. SKILLS SECTION ================= -->
+        <section id="syalma_skills" class="syalma_section">
+            <div class="syalma_container">
+                <div class="syalma_section_header">
+                    <div>
+                        <span class="syalma_section_tag">Keahlian & Teknologi</span>
+                        <h2 class="syalma_section_title">Keahlian</h2>
+                        <div class="syalma_title_line"></div>
+                    </div>
+
+                    <div class="syalma_filter_group" id="syalma_skill_filters">
+                        <button class="syalma_filter_btn syalma_filter_active" data-filter="all">Semua</button>
+                        <button class="syalma_filter_btn" data-filter="code">Pemrograman</button>
+                        <button class="syalma_filter_btn" data-filter="design">Desain</button>
+                    </div>
+                </div>
+
+                <div class="syalma_skills_grid" id="syalma_skills_container">
+                    <!-- 1. HTML -->
+                    <div class="syalma_skill_card" data-category="code">
+                        <div class="syalma_skill_left">
+                            <svg class="syalma_skill_icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="#E44D26" d="M19 114L9 0h110l-10 114-45 14z"/>
+                                <path fill="#F16529" d="M64 117.2l36.4-10.1L108.9 9H64z"/>
+                                <path fill="#EBEBEB" d="M64 52.5H45.5L44.2 38H64V24H29.1l.3 3.7 3.4 38.8H64zm0 36.1l-.1.1-15.4-4.2-1-11.2H33.6l1.9 21.8 28.4 7.9.1-.1z"/>
+                                <path fill="#FFFFFF" d="M64 52.5v14h17.1l-1.6 18-15.5 4.2v14.6l28.5-7.9.2-2.3 3.3-36.7.3-3.9H64zm0-28.5v14h33.6l.3-3.1.6-7.2.3-3.7H64z"/>
+                            </svg>
+                            <div>
+                                <span class="syalma_skill_name">HTML</span>
+                                <span class="syalma_skill_cat">Struktur Web</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. CSS -->
+                    <div class="syalma_skill_card" data-category="code">
+                        <div class="syalma_skill_left">
+                            <svg class="syalma_skill_icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="#1572B6" d="M19 114L9 0h110l-10 114-45 14z"/>
+                                <path fill="#33A9DC" d="M64 117.2l36.4-10.1L108.9 9H64z"/>
+                                <path fill="#FFFFFF" d="M64 51.8h18.3l1.3-14.2H64V23.8h34.8l-.3 3.7-3.4 38.1H64z"/>
+                                <path fill="#EBEBEB" d="M64 88.4l-.1.1-15.4-4.2-1-11.1H33.6l1.9 21.7 28.4 7.9.1-.1z"/>
+                                <path fill="#FFFFFF" d="M81.1 65l-1.7 19.3-15.4 4.2v14.5l28.4-7.9.2-2.3 2.5-27.8z"/>
+                                <path fill="#EBEBEB" d="M64 23.8v13.8H30.5l-.3-3.1-.6-7-.3-3.7H64zm0 28v13.8H48.7l-.3-3.1-.6-7-.3-3.7H64z"/>
+                            </svg>
+                            <div>
+                                <span class="syalma_skill_name">CSS</span>
+                                <span class="syalma_skill_cat">Tata Letak Modern</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Figma -->
+                    <div class="syalma_skill_card" data-category="design">
+                        <div class="syalma_skill_left">
+                            <svg class="syalma_skill_icon" viewBox="0 0 38 57" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="#1ABCFE" d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z"/>
+                                <path fill="#0ACF83" d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z"/>
+                                <path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z"/>
+                                <path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z"/>
+                                <path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z"/>
+                            </svg>
+                            <div>
+                                <span class="syalma_skill_name">Figma</span>
+                                <span class="syalma_skill_cat">Prototipe UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. PHP -->
+                    <div class="syalma_skill_card" data-category="code">
+                        <div class="syalma_skill_left">
+                            <svg class="syalma_skill_icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                                <ellipse cx="64" cy="64" rx="60" ry="32" fill="#777BB4"/>
+                                <ellipse cx="64" cy="64" rx="56" ry="28.5" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity="0.85"/>
+                                <text x="64" y="73" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-weight="900" font-size="33" letter-spacing="-1">php</text>
+                            </svg>
+                            <div>
+                                <span class="syalma_skill_name">PHP</span>
+                                <span class="syalma_skill_cat">Pengembangan Backend</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. JavaScript -->
+                    <div class="syalma_skill_card" data-category="code">
+                        <div class="syalma_skill_left">
+                            <svg class="syalma_skill_icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="128" height="128" rx="16" fill="#F7DF1E"/>
+                                <path fill="#000000" d="M85.5 99.2c2.8 4.6 6.5 8 13 8 5.5 0 9-2.7 9-6.5 0-4.5-3.6-6.1-9.6-8.7l-3.3-1.4c-9.5-4.1-15.8-9.1-15.8-19.9 0-9.9 7.5-17.4 19.3-17.4 8.4 0 14.4 2.9 18.7 10.6l-10.2 6.6c-2.3-4-4.7-5.6-8.5-5.6-3.9 0-6.3 2.5-6.3 5.6 0 3.9 2.5 5.5 8.1 8l3.3 1.4c11.2 4.8 17.5 9.7 17.5 20.7 0 11.9-9.3 18.4-21.9 18.4-12.3 0-20.2-5.8-24.1-13.5l10.8-6.3zm-46.8 1c2.1 3.7 4 6.8 8.6 6.8 4.4 0 7.1-1.7 7.1-8.4V54.2h13.3v44.6c0 13.5-7.9 19.7-19.5 19.7-10.5 0-16.5-5.4-19.6-12l10.1-6.3z"/>
+                            </svg>
+                            <div>
+                                <span class="syalma_skill_name">JavaScript</span>
+                                <span class="syalma_skill_cat">Logika Interaktif</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Python -->
+                    <div class="syalma_skill_card" data-category="code">
+                        <div class="syalma_skill_left">
+                            <svg class="syalma_skill_icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="syalmaPyBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#387EB8"/>
+                                        <stop offset="100%" stop-color="#366994"/>
+                                    </linearGradient>
+                                    <linearGradient id="syalmaPyYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FFE052"/>
+                                        <stop offset="100%" stop-color="#FFC331"/>
+                                    </linearGradient>
+                                </defs>
+                                <path fill="url(#syalmaPyBlue)" d="M63.4 9.5c-27.7 0-26 12-26 12v12.5h26.5v3.8H26.9S9.2 35.8 9.2 63.7c0 27.9 15.5 26.9 15.5 26.9h9.2V77.7s-.5-15.5 15.2-15.5h26.2s14.7.2 14.7-14.2V24.1S92.3 9.5 63.4 9.5zm-14.6 8.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/>
+                                <path fill="url(#syalmaPyYellow)" d="M64.6 118.5c27.7 0 26-12 26-12V94H64.1v-3.8h37s17.7 2 17.7-25.9c0-27.9-15.5-26.9-15.5-26.9h-9.2v12.9s.5 15.5-15.2 15.5H52.7s-14.7-.2-14.7 14.2v23.9s-2.3 14.6 26.6 14.6zm14.6-8.4a4.8 4.8 0 1 1 0-9.6 4.8 4.8 0 0 1 0 9.6z"/>
+                            </svg>
+                            <div>
+                                <span class="syalma_skill_name">Python</span>
+                                <span class="syalma_skill_cat">Pemrograman & Data</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7. Canva -->
+                    <div class="syalma_skill_card" data-category="design">
+                        <div class="syalma_skill_left">
+                            <svg class="syalma_skill_icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="syalmaCanvaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#00C4CC"/>
+                                        <stop offset="52%" stop-color="#3B82F6"/>
+                                        <stop offset="100%" stop-color="#7D2AE8"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="64" cy="64" r="58" fill="url(#syalmaCanvaGrad)"/>
+                                <text x="64" y="75" text-anchor="middle" fill="#FFFFFF" font-family="'Outfit', Georgia, serif" font-style="italic" font-weight="700" font-size="33">Canva</text>
+                            </svg>
+                            <div>
+                                <span class="syalma_skill_name">Canva</span>
+                                <span class="syalma_skill_cat">Visual & Branding</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= F. PORTFOLIO SECTION ================= -->
+        <section id="syalma_portfolio" class="syalma_section syalma_section_alt">
+            <div class="syalma_container">
+                <div class="syalma_section_header">
+                    <div>
+                        <span class="syalma_section_tag">Karya Pilihan</span>
+                        <h2 class="syalma_section_title">Portofolio Saya</h2>
+                        <div class="syalma_title_line"></div>
+                    </div>
+
+                    <div class="syalma_filter_group" id="syalma_project_filters">
+                        <button class="syalma_filter_btn syalma_filter_active" data-project-filter="all">Semua Proyek</button>
+                        <button class="syalma_filter_btn" data-project-filter="web">Pengembangan Web</button>
+                        <button class="syalma_filter_btn" data-project-filter="uiux">Desain UI/UX</button>
+                    </div>
+                </div>
+
+                <div class="syalma_projects_grid">
+                    <!-- Proyek 1 -->
+                    <article class="syalma_project_card" data-project-cat="web">
+                        <div class="syalma_project_thumb syalma_thumb_1">
+                            <span class="syalma_project_badge">Aplikasi Web</span>
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+                        <div class="syalma_project_body">
+                            <h3 class="syalma_project_title">Wash It Laundry</h3>
+                            <p class="syalma_project_desc">Sistem informasi dan aplikasi manajemen layanan laundry berbasis web yang memudahkan pencatatan transaksi serta status cucian pelanggan.</p>
+                            <div class="syalma_project_tags">
+                                <span class="syalma_tag_pill">PHP</span>
+                                <span class="syalma_tag_pill">MySQL</span>
+                                <span class="syalma_tag_pill">Bootstrap</span>
+                            </div>
+                            <div class="syalma_project_actions">
+                                <a href="https://washitlaundry.free.nf/" target="_blank" rel="noopener noreferrer" class="syalma_project_link">
+                                    Kunjungi Web <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                                <button type="button" class="syalma_detail_btn" onclick="openSyalmaProjectModal('Wash It Laundry', 'Aplikasi manajemen operasional laundry berbasis web dengan fitur pencatatan pesanan, perhitungan otomatis, dan pelacakan status cucian.', ['Manajemen data pelanggan & pesanan', 'Perhitungan biaya laundry otomatis', 'Antarmuka dashboard admin yang responsif'], 'PHP, MySQL, HTML/CSS', 'fa-shirt')">
+                                    Rincian
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyek 2 -->
+                    <article class="syalma_project_card" data-project-cat="web">
+                        <div class="syalma_project_thumb syalma_thumb_2">
+                            <span class="syalma_project_badge">Web Pariwisata</span>
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <div class="syalma_project_body">
+                            <h3 class="syalma_project_title">Nuansa Tasik.id</h3>
+                            <p class="syalma_project_desc">Platform informasi destinasi wisata daerah Tasikmalaya yang menyajikan galeri tempat wisata, budaya lokal, dan panduan perjalanan.</p>
+                            <div class="syalma_project_tags">
+                                <span class="syalma_tag_pill">HTML5</span>
+                                <span class="syalma_tag_pill">CSS3</span>
+                                <span class="syalma_tag_pill">JavaScript</span>
+                            </div>
+                            <div class="syalma_project_actions">
+                                <a href="https://meliasyalma.github.io/Nuansa-Tasik.id/" target="_blank" rel="noopener noreferrer" class="syalma_project_link">
+                                    Kunjungi Web <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                                <button type="button" class="syalma_detail_btn" onclick="openSyalmaProjectModal('Nuansa Tasik.id', 'Website promosi dan direktori wisata Tasikmalaya dengan tampilan visual modern dan navigasi yang ramah pengguna.', ['Katalog destinasi wisata & kuliner', 'Desain responsif untuk mobile & desktop', 'Interaksi halaman dinamis dengan JavaScript'], 'HTML5, CSS3, JavaScript', 'fa-map-location-dot')">
+                                    Rincian
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyek 3 -->
+                    <article class="syalma_project_card" data-project-cat="uiux">
+                        <div class="syalma_project_thumb syalma_thumb_3">
+                            <span class="syalma_project_badge">Prototipe UI/UX</span>
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <div class="syalma_project_body">
+                            <h3 class="syalma_project_title">Desain Antarmuka Portofolio</h3>
+                            <p class="syalma_project_desc">Perancangan sistem desain (Design System) dan prototipe interaktif website portofolio personal menggunakan pendekatan minimalis modern.</p>
+                            <div class="syalma_project_tags">
+                                <span class="syalma_tag_pill">Figma</span>
+                                <span class="syalma_tag_pill">UI/UX</span>
+                                <span class="syalma_tag_pill">Sistem Desain</span>
+                            </div>
+                            <div class="syalma_project_actions">
+                                <button type="button" class="syalma_project_link" onclick="openSyalmaProjectModal('Desain Antarmuka Portofolio', 'Eksplorasi desain antarmuka portofolio modern dengan dukungan mode terang & gelap serta hierarki tipografi yang jelas.', ['Komponen UI modular & konsisten', 'Prototipe interaktif di Figma', 'Optimasi keterbacaan & kontras warna'], 'Figma, Canva', 'fa-pen-nib')">
+                                    Lihat Studi Kasus <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= G. TESTIMONIAL SECTION ================= -->
+        <section id="syalma_testimonials" class="syalma_section">
+            <div class="syalma_container">
+                <div class="text-center mb-5">
+                    <span class="syalma_section_tag">Ulasan Pengguna & Klien</span>
+                    <h2 class="syalma_section_title">Apa Kata Mereka</h2>
+                    <div class="syalma_title_line mx-auto"></div>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- Testimoni 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_testimonial_card">
+                            <div>
+                                <div class="syalma_testi_top">
+                                    <div class="syalma_testi_rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <i class="fa-solid fa-quote-right syalma_quote_icon"></i>
+                                </div>
+                                <p class="syalma_testi_text">"Hasil pengerjaan website sangat memuaskan, responsif di HP maupun laptop, dan desainnya terlihat modern. Sangat direkomendasikan!"</p>
+                            </div>
+                            <div class="syalma_testi_user">
+                                <div class="syalma_testi_avatar"><i class="fa-solid fa-user"></i></div>
+                                <div>
+                                    <h4 class="syalma_testi_name">Budi Santoso</h4>
+                                    <span class="syalma_testi_role">Pemilik Wash It Laundry</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_testimonial_card">
+                            <div>
+                                <div class="syalma_testi_top">
+                                    <div class="syalma_testi_rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <i class="fa-solid fa-quote-right syalma_quote_icon"></i>
+                                </div>
+                                <p class="syalma_testi_text">"Komunikasi selama pengerjaan proyek sangat lancar, cepat menangkap kebutuhan desain, dan hasil akhirnya melebihi ekspektasi."</p>
+                            </div>
+                            <div class="syalma_testi_user">
+                                <div class="syalma_testi_avatar"><i class="fa-solid fa-user"></i></div>
+                                <div>
+                                    <h4 class="syalma_testi_name">Rina Melati</h4>
+                                    <span class="syalma_testi_role">Rekan Kolaborasi Proyek</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_testimonial_card">
+                            <div>
+                                <div class="syalma_testi_top">
+                                    <div class="syalma_testi_rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                    </div>
+                                    <i class="fa-solid fa-quote-right syalma_quote_icon"></i>
+                                </div>
+                                <p class="syalma_testi_text">"Antarmuka web pariwisata Nuansa Tasik sangat menarik, informatif, dan mudah dinavigasi oleh pengunjung website kami."</p>
+                            </div>
+                            <div class="syalma_testi_user">
+                                <div class="syalma_testi_avatar"><i class="fa-solid fa-user"></i></div>
+                                <div>
+                                    <h4 class="syalma_testi_name">Andi Pratama</h4>
+                                    <span class="syalma_testi_role">Kontributor Wisata Lokal</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 4 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_testimonial_card">
+                            <div>
+                                <div class="syalma_testi_top">
+                                    <div class="syalma_testi_rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <i class="fa-solid fa-quote-right syalma_quote_icon"></i>
+                                </div>
+                                <p class="syalma_testi_text">"Prototipe Figma yang dibuat sangat rapi, pemilihan palet warnanya harmonis, dan alur penggunaannya mudah dipahami tim pengembang."</p>
+                            </div>
+                            <div class="syalma_testi_user">
+                                <div class="syalma_testi_avatar"><i class="fa-solid fa-user"></i></div>
+                                <div>
+                                    <h4 class="syalma_testi_name">Nabila Putri</h4>
+                                    <span class="syalma_testi_role">Rekan Desain UI/UX</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 5 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_testimonial_card">
+                            <div>
+                                <div class="syalma_testi_top">
+                                    <div class="syalma_testi_rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <i class="fa-solid fa-quote-right syalma_quote_icon"></i>
+                                </div>
+                                <p class="syalma_testi_text">"Struktur kode HTML, CSS, dan JavaScript yang disusun sangat bersih serta konsisten. Menunjukkan pemahaman front-end dan logika web yang kuat."</p>
+                            </div>
+                            <div class="syalma_testi_user">
+                                <div class="syalma_testi_avatar"><i class="fa-solid fa-user"></i></div>
+                                <div>
+                                    <h4 class="syalma_testi_name">Dimas Saputra</h4>
+                                    <span class="syalma_testi_role">Pengembang Web</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 6 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="syalma_testimonial_card">
+                            <div>
+                                <div class="syalma_testi_top">
+                                    <div class="syalma_testi_rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <i class="fa-solid fa-quote-right syalma_quote_icon"></i>
+                                </div>
+                                <p class="syalma_testi_text">"Sejak memakai sistem web buatan, pencatatan transaksi usaha kami menjadi jauh lebih cepat, tertata, dan minim kesalahan."</p>
+                            </div>
+                            <div class="syalma_testi_user">
+                                <div class="syalma_testi_avatar"><i class="fa-solid fa-user"></i></div>
+                                <div>
+                                    <h4 class="syalma_testi_name">Citra Lestari</h4>
+                                    <span class="syalma_testi_role">Klien UMKM Digital</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= HALAMAN BARU: DETAIL KEUNGGULAN LAYANAN ================= -->
+    <section id="syalma_service_detail_page">
+        <div class="syalma_container">
+            <button type="button" class="syalma_detail_back_btn" onclick="closeServiceDetailPage()">
+                <i class="fa-solid fa-arrow-left"></i> Kembali ke Beranda
+            </button>
+
+            <div class="syalma_detail_hero_card">
+                <div class="syalma_detail_header">
+                    <div class="syalma_detail_big_icon">
+                        <i id="syalma_srv_icon" class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <div>
+                        <span class="syalma_section_tag" id="syalma_srv_badge">Detail Keunggulan Layanan</span>
+                        <h1 class="syalma_section_title" id="syalma_srv_title">Desain Responsif</h1>
+                    </div>
+                </div>
+
+                <p id="syalma_srv_intro" style="color: var(--syalma-text); font-size: 1.02rem; line-height: 1.75;"></p>
+
+                <div class="syalma_detail_grid">
+                    <div>
+                        <h3 style="font-family: 'Outfit', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--syalma-dark);">Apa Saja yang Anda Dapatkan?</h3>
+                        <ul class="syalma_detail_list" id="syalma_srv_benefits"></ul>
+
+                        <h3 class="mt-4" style="font-family: 'Outfit', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--syalma-dark);">Alur Pengerjaan</h3>
+                        <p id="syalma_srv_process" style="color: var(--syalma-text); font-size: 0.94rem; margin-top: 8px;"></p>
+                    </div>
+
+                    <div class="syalma_detail_sidebox">
+                        <h4 style="font-family: 'Outfit', sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--syalma-dark); margin-bottom: 12px;">Teknologi & Perangkat</h4>
+                        <div class="d-flex flex-wrap gap-2 mb-4" id="syalma_srv_tools"></div>
+
+                        <h4 style="font-family: 'Outfit', sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--syalma-dark); margin-bottom: 8px;">Estimasi Pengerjaan</h4>
+                        <p id="syalma_srv_duration" style="color: var(--syalma-primary); font-weight: 700; font-size: 0.95rem; margin-bottom: 20px;"></p>
+
+                        <button type="button" class="syalma_btn syalma_btn_primary w-100 justify-content-center" onclick="openSyalmaContactModal()">
+                            <i class="fa-solid fa-paper-plane"></i> Konsultasi Layanan Ini
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= H. FOOTER ================= -->
+    <footer id="syalma_footer">
+        <div class="syalma_container">
+            <div class="syalma_footer_grid">
+                <div class="syalma_footer_brand">
+                    <h3>Web<span>.Portofolio</span></h3>
+                    <p>Merancang, mengodekan, dan menciptakan pengalaman digital yang berdampak. Membangun solusi web kreatif dan responsif.</p>
+                    <div class="syalma_footer_socials">
+                        <a href="https://github.com/meliasyalma" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:syalmamelya@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="#syalma_home" onclick="closeServiceDetailPage()" aria-label="Portofolio"><i class="fa-solid fa-globe"></i></a>
+                    </div>
+                </div>
+
+                <div class="syalma_footer_links">
+                    <h4>Navigasi Cepat</h4>
+                    <ul>
+                        <li><a href="#syalma_home" onclick="closeServiceDetailPage()">Beranda</a></li>
+                        <li><a href="#syalma_features" onclick="closeServiceDetailPage()">Keunggulan</a></li>
+                        <li><a href="#syalma_about" onclick="closeServiceDetailPage()">Tentang Saya</a></li>
+                        <li><a href="#syalma_skills" onclick="closeServiceDetailPage()">Keahlian</a></li>
+                        <li><a href="#syalma_portfolio" onclick="closeServiceDetailPage()">Portofolio</a></li>
+                        <li><a href="#syalma_testimonials" onclick="closeServiceDetailPage()">Testimoni</a></li>
+                    </ul>
+                </div>
+
+                <div class="syalma_footer_contacts">
+                    <h4>Informasi Kontak</h4>
+                    <p><i class="fa-solid fa-envelope"></i> syalmamelya@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +62 812 3456 7890</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Tasikmalaya, Jawa Barat, Indonesia</p>
+                </div>
+            </div>
+
+            <div class="syalma_footer_bottom">
+                <p>&copy; 2026 Hak cipta dilindungi undang-undang.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL DETAIL PROJECT ================= -->
+    <div id="syalma_project_modal" class="syalma_modal_overlay">
+        <div class="syalma_modal_box">
+            <button class="syalma_modal_close" onclick="closeSyalmaModal('syalma_project_modal')">&times;</button>
+            <div class="syalma_modal_preview_banner">
+                <i id="syalma_modal_icon" class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3 id="syalma_modal_title">Judul Proyek</h3>
+            <p id="syalma_modal_desc">Deskripsi proyek.</p>
+            <ul class="syalma_modal_features" id="syalma_modal_features_list"></ul>
+            <div class="syalma_modal_tech">
+                <strong>Perangkat / Teknologi:</strong> <span id="syalma_modal_tools">HTML, CSS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL CONTACT ME ================= -->
+    <div id="syalma_contact_modal" class="syalma_modal_overlay">
+        <div class="syalma_modal_box">
+            <button class="syalma_modal_close" onclick="closeSyalmaModal('syalma_contact_modal')">&times;</button>
+            <h3>Kirim Pesan</h3>
+            <p>Tertarik berkolaborasi atau berdiskusi tentang proyek? Kirim pesan langsung kepada Syalma!</p>
+            <form id="syalma_contact_form" onsubmit="handleSyalmaMessage(event)">
+                <div class="syalma_form_group">
+                    <label for="syalma_sender_name">Nama Lengkap</label>
+                    <input type="text" id="syalma_sender_name" class="syalma_form_input" placeholder="Masukkan namamu..." required>
+                </div>
+                <div class="syalma_form_group">
+                    <label for="syalma_sender_email">Alamat Email</label>
+                    <input type="email" id="syalma_sender_email" class="syalma_form_input" placeholder="nama@email.com" required>
+                </div>
+                <div class="syalma_form_group">
+                    <label for="syalma_sender_msg">Pesan</label>
+                    <textarea id="syalma_sender_msg" rows="3" class="syalma_form_input" placeholder="Tulis pesanmu di sini..." required></textarea>
+                </div>
+                <button type="submit" class="syalma_btn syalma_btn_primary" style="width: 100%; justify-content: center;">
+                    <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="syalma_toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="syalma_toast_text">Pesan berhasil dikirim!</span>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="syalma_back_top" id="syalma_back_top_btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>

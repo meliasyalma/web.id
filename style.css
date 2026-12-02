@@ -1,0 +1,1378 @@
+/* ================= VARIABEL & TOKEN DESAIN EMERALD-TEAL ================= */
+:root {
+--syalma-primary: #0D9488;
+--syalma-primary-dark: #0F766E;
+--syalma-primary-light: #CCFBF1;
+--syalma-accent: #10B981;
+--syalma-accent-soft: #D1FAE5;
+--syalma-hero-bg: radial-gradient(circle at top right, #CCFBF1 0%, #F0FDFA 48%, #FFFFFF 100%);
+--syalma-dark: #0F172A;
+--syalma-text: #475569;
+--syalma-bg: #FFFFFF;
+--syalma-section-alt: #F8FAFC;
+--syalma-surface: rgba(255, 255, 255, 0.92);
+--syalma-card-bg: #FFFFFF;
+--syalma-border: #E2E8F0;
+--syalma-shadow: 0 12px 32px rgba(13, 148, 136, 0.10);
+--syalma-dot-color: rgba(13, 148, 136, 0.16);
+}
+
+body.syalma_dark_mode {
+--syalma-primary: #2DD4BF;
+--syalma-primary-dark: #14B8A6;
+--syalma-primary-light: rgba(45, 212, 191, 0.15);
+--syalma-accent: #34D399;
+--syalma-accent-soft: rgba(52, 211, 153, 0.15);
+--syalma-hero-bg: radial-gradient(circle at top right, #0B2926 0%, #071718 55%, #060D13 100%);
+--syalma-dark: #F1F5F9;
+--syalma-text: #94A3B8;
+--syalma-bg: #070D14;
+--syalma-section-alt: #0B131E;
+--syalma-surface: rgba(11, 19, 30, 0.90);
+--syalma-card-bg: #0F1A28;
+--syalma-border: #1E293B;
+--syalma-shadow: 0 14px 34px rgba(0, 0, 0, 0.48);
+--syalma-dot-color: rgba(45, 212, 191, 0.12);
+}
+
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Plus Jakarta Sans', sans-serif;
+color: var(--syalma-dark);
+background-color: var(--syalma-bg);
+line-height: 1.65;
+transition: background-color 0.35s ease, color 0.35s ease;
+overflow-x: hidden;
+}
+
+.syalma_container {
+max-width: 1140px;
+margin: 0 auto;
+padding: 0 24px;
+width: 100%;
+}
+
+/* ================= A. NAVBAR ================= */
+#syalma_header {
+background: var(--syalma-surface);
+backdrop-filter: blur(16px);
+-webkit-backdrop-filter: blur(16px);
+border-bottom: 1px solid var(--syalma-border);
+position: sticky;
+top: 0;
+z-index: 1000;
+transition: all 0.35s ease;
+}
+
+.syalma_nav_wrapper {
+display: flex;
+justify-content: space-between;
+align-items: center;
+height: 76px;
+}
+
+.syalma_logo {
+display: flex;
+align-items: center;
+gap: 10px;
+text-decoration: none;
+font-family: 'Outfit', sans-serif;
+font-size: 1.45rem;
+font-weight: 800;
+color: var(--syalma-dark);
+letter-spacing: -0.02em;
+}
+
+.syalma_logo_icon {
+width: 38px;
+height: 38px;
+border-radius: 12px;
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-accent));
+color: #FFFFFF;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 0.95rem;
+box-shadow: 0 6px 16px rgba(13, 148, 136, 0.32);
+}
+
+.syalma_logo_text span {
+color: var(--syalma-primary);
+}
+
+.syalma_nav_right {
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+.syalma_menu {
+display: flex;
+list-style: none;
+gap: 24px;
+margin: 0;
+padding: 0;
+}
+
+.syalma_nav_link {
+text-decoration: none;
+color: var(--syalma-text);
+font-weight: 600;
+font-size: 0.92rem;
+transition: color 0.25s ease;
+position: relative;
+padding: 6px 0;
+}
+
+.syalma_nav_link:hover,
+.syalma_nav_link.syalma_active {
+color: var(--syalma-primary);
+}
+
+.syalma_nav_link.syalma_active::after {
+content: '';
+position: absolute;
+bottom: -2px;
+left: 0;
+width: 100%;
+height: 3px;
+background: linear-gradient(90deg, var(--syalma-primary), var(--syalma-accent));
+border-radius: 99px;
+}
+
+.syalma_theme_btn {
+width: 42px;
+height: 42px;
+border-radius: 12px;
+border: 1px solid var(--syalma-border);
+background: var(--syalma-card-bg);
+color: var(--syalma-dark);
+display: inline-flex;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+font-size: 1rem;
+transition: all 0.25s ease;
+}
+
+.syalma_theme_btn:hover {
+border-color: var(--syalma-primary);
+color: var(--syalma-primary);
+transform: translateY(-2px);
+}
+
+.syalma_hamburger {
+display: none;
+background: none;
+border: none;
+font-size: 1.5rem;
+color: var(--syalma-dark);
+cursor: pointer;
+padding: 6px;
+}
+
+/* ================= B. HERO SECTION ================= */
+.syalma_hero {
+position: relative;
+background: var(--syalma-hero-bg);
+padding: 80px 0;
+overflow: hidden;
+}
+
+.syalma_hero_dots {
+position: absolute;
+inset: 0;
+background-image: radial-gradient(var(--syalma-dot-color) 1.5px, transparent 1.5px);
+background-size: 26px 26px;
+pointer-events: none;
+}
+
+.syalma_orb_1 {
+position: absolute;
+top: -80px;
+right: -40px;
+width: 380px;
+height: 380px;
+background: radial-gradient(circle, rgba(13, 148, 136, 0.22) 0%, transparent 70%);
+border-radius: 50%;
+animation: syalmaOrbFloat 8s ease-in-out infinite;
+pointer-events: none;
+}
+
+.syalma_orb_2 {
+position: absolute;
+bottom: -90px;
+left: 4%;
+width: 300px;
+height: 300px;
+background: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, transparent 70%);
+border-radius: 50%;
+animation: syalmaOrbFloat 10s ease-in-out infinite reverse;
+pointer-events: none;
+}
+
+@keyframes syalmaOrbFloat {
+0%, 100% { transform: translate(0, 0) scale(1); }
+50% { transform: translate(18px, -22px) scale(1.05); }
+}
+
+.syalma_hero_grid {
+position: relative;
+z-index: 2;
+display: grid;
+grid-template-columns: 1.15fr 0.85fr;
+align-items: center;
+gap: 44px;
+}
+
+.syalma_status_badge {
+display: inline-flex;
+align-items: center;
+gap: 9px;
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+padding: 6px 16px;
+border-radius: 999px;
+font-size: 0.82rem;
+font-weight: 600;
+color: var(--syalma-primary);
+margin-bottom: 18px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.syalma_status_dot {
+width: 8px;
+height: 8px;
+background-color: #10B981;
+border-radius: 50%;
+box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25);
+animation: syalmaPulse 1.8s infinite;
+}
+
+@keyframes syalmaPulse {
+0%, 100% { transform: scale(1); opacity: 1; }
+50% { transform: scale(1.25); opacity: 0.7; }
+}
+
+.syalma_greeting {
+font-size: 1.15rem;
+font-weight: 600;
+color: var(--syalma-text);
+margin-bottom: 4px;
+}
+
+.syalma_hero_title {
+font-family: 'Outfit', sans-serif;
+font-size: 3.1rem;
+line-height: 1.12;
+font-weight: 800;
+color: var(--syalma-dark);
+margin-bottom: 12px;
+letter-spacing: -0.02em;
+}
+
+.syalma_hero_title span {
+background: linear-gradient(120deg, var(--syalma-primary), var(--syalma-accent));
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+.syalma_hero_role {
+display: inline-flex;
+align-items: center;
+gap: 4px;
+font-size: 1.22rem;
+font-weight: 700;
+color: var(--syalma-primary);
+margin-bottom: 16px;
+min-height: 32px;
+cursor: pointer;
+transition: transform 0.25s ease;
+}
+
+.syalma_hero_role:hover {
+transform: translateX(4px);
+}
+
+.syalma_cursor {
+color: var(--syalma-accent);
+font-weight: 800;
+animation: syalmaBlink 0.8s infinite;
+}
+
+@keyframes syalmaBlink {
+0%, 100% { opacity: 1; }
+50% { opacity: 0; }
+}
+
+.syalma_hero_desc {
+color: var(--syalma-text);
+font-size: 1rem;
+max-width: 520px;
+margin-bottom: 30px;
+}
+
+.syalma_hero_buttons {
+display: flex;
+gap: 14px;
+flex-wrap: wrap;
+}
+
+.syalma_btn {
+display: inline-flex;
+align-items: center;
+gap: 9px;
+padding: 13px 26px;
+border-radius: 12px;
+font-weight: 600;
+font-size: 0.95rem;
+text-decoration: none;
+cursor: pointer;
+border: none;
+font-family: inherit;
+transition: all 0.3s ease;
+}
+
+.syalma_btn_primary {
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-primary-dark));
+color: #FFFFFF;
+box-shadow: 0 8px 20px rgba(13, 148, 136, 0.28);
+}
+
+.syalma_btn_primary:hover {
+transform: translateY(-3px);
+box-shadow: 0 12px 26px rgba(13, 148, 136, 0.38);
+color: #FFFFFF;
+}
+
+.syalma_btn_outline {
+background: var(--syalma-card-bg);
+color: var(--syalma-dark);
+border: 1.5px solid var(--syalma-border);
+}
+
+.syalma_btn_outline:hover {
+border-color: var(--syalma-primary);
+color: var(--syalma-primary);
+transform: translateY(-3px);
+}
+
+/* Ilustrasi Hero Interaktif */
+.syalma_hero_visual {
+perspective: 1000px;
+cursor: pointer;
+}
+
+.syalma_hero_illustration {
+transition: transform 0.15s ease-out;
+transform-style: preserve-3d;
+}
+
+.syalma_hero_illustration svg {
+width: 100%;
+max-width: 450px;
+height: auto;
+display: block;
+margin: 0 auto;
+filter: drop-shadow(0 18px 30px rgba(13, 148, 136, 0.16));
+}
+
+.syalma_orbit_ring {
+transform-origin: 250px 190px;
+animation: syalmaSpinSlow 24s linear infinite;
+}
+
+@keyframes syalmaSpinSlow {
+from { transform: rotate(0deg); }
+to { transform: rotate(360deg); }
+}
+
+.syalma_float_slow {
+animation: syalmaFloat 4.2s ease-in-out infinite;
+}
+
+.syalma_float_fast {
+animation: syalmaFloat 3.2s ease-in-out infinite reverse;
+}
+
+@keyframes syalmaFloat {
+0%, 100% { transform: translateY(0px); }
+50% { transform: translateY(-10px); }
+}
+
+.syalma_hero_hint {
+text-align: center;
+font-size: 0.78rem;
+color: var(--syalma-text);
+margin-top: 8px;
+font-weight: 500;
+}
+
+/* ================= SECTION UMUM ================= */
+.syalma_section {
+padding: 80px 0;
+}
+
+.syalma_section_alt {
+background-color: var(--syalma-section-alt);
+border-top: 1px solid var(--syalma-border);
+border-bottom: 1px solid var(--syalma-border);
+}
+
+.syalma_section_tag {
+display: inline-block;
+font-size: 0.78rem;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.08em;
+color: var(--syalma-primary);
+margin-bottom: 6px;
+}
+
+.syalma_section_header {
+display: flex;
+justify-content: space-between;
+align-items: flex-end;
+flex-wrap: wrap;
+gap: 16px;
+margin-bottom: 36px;
+}
+
+.syalma_section_title {
+font-family: 'Outfit', sans-serif;
+font-size: 2rem;
+font-weight: 700;
+color: var(--syalma-dark);
+margin: 0;
+}
+
+.syalma_title_line {
+width: 56px;
+height: 4px;
+background: linear-gradient(90deg, var(--syalma-primary), var(--syalma-accent));
+border-radius: 4px;
+margin-top: 10px;
+}
+
+/* ================= C. FEATURE SECTION (KEUNGGULAN LAYANAN) ================= */
+.syalma_feature_card {
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+border-radius: 20px;
+padding: 32px 24px;
+text-align: center;
+height: 100%;
+transition: all 0.3s ease;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+cursor: pointer;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+.syalma_feature_card:hover {
+transform: translateY(-6px);
+box-shadow: var(--syalma-shadow);
+border-color: var(--syalma-primary);
+}
+
+.syalma_feature_icon_wrapper {
+width: 64px;
+height: 64px;
+margin: 0 auto 20px;
+background: var(--syalma-primary-light);
+color: var(--syalma-primary);
+border-radius: 18px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.55rem;
+transition: all 0.3s ease;
+}
+
+.syalma_feature_card:hover .syalma_feature_icon_wrapper {
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-accent));
+color: #FFFFFF;
+transform: rotate(-4deg) scale(1.05);
+}
+
+.syalma_feature_title {
+font-family: 'Outfit', sans-serif;
+font-size: 1.22rem;
+font-weight: 700;
+color: var(--syalma-dark);
+margin-bottom: 10px;
+}
+
+.syalma_feature_desc {
+font-size: 0.91rem;
+color: var(--syalma-text);
+line-height: 1.65;
+margin-bottom: 18px;
+}
+
+.syalma_feature_cta {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 6px;
+font-size: 0.85rem;
+font-weight: 700;
+color: var(--syalma-primary);
+margin-top: auto;
+transition: gap 0.25s ease;
+}
+
+.syalma_feature_card:hover .syalma_feature_cta {
+gap: 10px;
+color: var(--syalma-accent);
+}
+
+/* ================= HALAMAN DETAIL LAYANAN ================= */
+#syalma_service_detail_page {
+display: none;
+min-height: calc(100vh - 76px);
+padding: 64px 0 90px;
+background: var(--syalma-bg);
+animation: syalmaFadeSlide 0.35s ease-out;
+}
+
+@keyframes syalmaFadeSlide {
+from { opacity: 0; transform: translateY(16px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+.syalma_detail_back_btn {
+display: inline-flex;
+align-items: center;
+gap: 8px;
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+color: var(--syalma-dark);
+padding: 11px 20px;
+border-radius: 12px;
+font-weight: 600;
+font-size: 0.9rem;
+cursor: pointer;
+margin-bottom: 28px;
+transition: all 0.25s ease;
+}
+
+.syalma_detail_back_btn:hover {
+border-color: var(--syalma-primary);
+color: var(--syalma-primary);
+transform: translateX(-4px);
+}
+
+.syalma_detail_hero_card {
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+border-radius: 24px;
+padding: 36px;
+box-shadow: var(--syalma-shadow);
+}
+
+.syalma_detail_header {
+display: flex;
+align-items: center;
+gap: 20px;
+margin-bottom: 24px;
+flex-wrap: wrap;
+}
+
+.syalma_detail_big_icon {
+width: 72px;
+height: 72px;
+border-radius: 20px;
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-accent));
+color: #FFFFFF;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 2rem;
+flex-shrink: 0;
+box-shadow: 0 10px 24px rgba(13, 148, 136, 0.3);
+}
+
+.syalma_detail_grid {
+display: grid;
+grid-template-columns: 1.2fr 0.8fr;
+gap: 32px;
+margin-top: 28px;
+padding-top: 28px;
+border-top: 1px solid var(--syalma-border);
+}
+
+.syalma_detail_list {
+list-style: none;
+padding: 0;
+margin: 16px 0 0;
+}
+
+.syalma_detail_list li {
+display: flex;
+align-items: flex-start;
+gap: 10px;
+margin-bottom: 12px;
+font-size: 0.95rem;
+color: var(--syalma-dark);
+}
+
+.syalma_detail_list li i {
+color: var(--syalma-primary);
+margin-top: 4px;
+}
+
+.syalma_detail_sidebox {
+background: var(--syalma-section-alt);
+border: 1px solid var(--syalma-border);
+border-radius: 18px;
+padding: 24px;
+}
+
+/* ================= D. ABOUT SECTION ================= */
+.syalma_about_grid {
+display: grid;
+grid-template-columns: 1.35fr 0.65fr;
+align-items: center;
+gap: 48px;
+}
+
+.syalma_about_desc {
+color: var(--syalma-text);
+font-size: 1rem;
+margin-top: 20px;
+margin-bottom: 24px;
+}
+
+.syalma_about_info {
+display: flex;
+flex-wrap: wrap;
+gap: 14px;
+}
+
+.syalma_info_item {
+display: flex;
+align-items: center;
+gap: 8px;
+font-size: 0.88rem;
+font-weight: 600;
+color: var(--syalma-dark);
+background: var(--syalma-card-bg);
+padding: 9px 15px;
+border-radius: 10px;
+border: 1px solid var(--syalma-border);
+}
+
+.syalma_info_item i {
+color: var(--syalma-primary);
+}
+
+.syalma_photo_card {
+position: relative;
+background: linear-gradient(145deg, var(--syalma-primary-light), var(--syalma-accent-soft));
+border-radius: 24px;
+padding: 14px;
+border: 2px solid var(--syalma-border);
+box-shadow: var(--syalma-shadow);
+max-width: 290px;
+margin-left: auto;
+transition: transform 0.35s ease;
+}
+
+.syalma_photo_card:hover {
+transform: perspective(800px) rotateY(-5deg) rotateX(4deg) scale(1.02);
+}
+
+.syalma_profile_img {
+width: 100%;
+height: 290px;
+object-fit: cover;
+border-radius: 16px;
+display: block;
+}
+
+/* ================= E. SKILLS SECTION ================= */
+.syalma_skills_grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 18px;
+}
+
+.syalma_skill_card {
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+border-radius: 16px;
+padding: 18px 20px;
+transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+cursor: pointer;
+position: relative;
+}
+
+.syalma_skill_card.syalma_hidden {
+display: none;
+}
+
+.syalma_skill_card:hover {
+border-color: var(--syalma-primary);
+transform: translateY(-6px);
+box-shadow: var(--syalma-shadow);
+}
+
+.syalma_skill_left {
+display: flex;
+align-items: center;
+gap: 14px;
+}
+
+.syalma_skill_icon {
+width: 38px;
+height: 38px;
+flex-shrink: 0;
+display: block;
+}
+
+.syalma_skill_name {
+font-weight: 700;
+font-size: 1rem;
+color: var(--syalma-dark);
+display: block;
+}
+
+.syalma_skill_cat {
+font-size: 0.76rem;
+color: var(--syalma-text);
+font-weight: 500;
+}
+
+/* ================= F. PORTFOLIO SECTION ================= */
+.syalma_filter_group {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+}
+
+.syalma_filter_btn {
+padding: 8px 18px;
+border-radius: 999px;
+border: 1px solid var(--syalma-border);
+background: var(--syalma-card-bg);
+color: var(--syalma-text);
+font-family: inherit;
+font-size: 0.85rem;
+font-weight: 600;
+cursor: pointer;
+transition: all 0.25s ease;
+}
+
+.syalma_filter_btn:hover,
+.syalma_filter_btn.syalma_filter_active {
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-primary-dark));
+color: #FFFFFF;
+border-color: var(--syalma-primary);
+box-shadow: 0 4px 14px rgba(13, 148, 136, 0.28);
+}
+
+.syalma_projects_grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 24px;
+}
+
+.syalma_project_card {
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+border-radius: 20px;
+overflow: hidden;
+transition: all 0.35s ease;
+display: flex;
+flex-direction: column;
+}
+
+.syalma_project_card.syalma_hidden {
+display: none;
+}
+
+.syalma_project_card:hover {
+transform: translateY(-8px);
+border-color: var(--syalma-primary);
+box-shadow: var(--syalma-shadow);
+}
+
+.syalma_project_thumb {
+height: 165px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 3rem;
+color: #FFFFFF;
+position: relative;
+}
+
+.syalma_project_badge {
+position: absolute;
+top: 14px;
+right: 14px;
+background: rgba(15, 23, 42, 0.55);
+backdrop-filter: blur(6px);
+color: #FFFFFF;
+font-size: 0.72rem;
+font-weight: 600;
+padding: 5px 12px;
+border-radius: 999px;
+}
+
+.syalma_thumb_1 { background: linear-gradient(135deg, #0D9488, #2DD4BF); }
+.syalma_thumb_2 { background: linear-gradient(135deg, #0F766E, #10B981); }
+.syalma_thumb_3 { background: linear-gradient(135deg, #115E59, #14B8A6); }
+
+.syalma_project_body {
+padding: 22px;
+display: flex;
+flex-direction: column;
+flex-grow: 1;
+}
+
+.syalma_project_title {
+font-family: 'Outfit', sans-serif;
+font-size: 1.2rem;
+font-weight: 700;
+margin-bottom: 8px;
+color: var(--syalma-dark);
+}
+
+.syalma_project_desc {
+font-size: 0.88rem;
+color: var(--syalma-text);
+margin-bottom: 16px;
+flex-grow: 1;
+}
+
+.syalma_project_tags {
+display: flex;
+flex-wrap: wrap;
+gap: 6px;
+margin-bottom: 18px;
+}
+
+.syalma_tag_pill {
+font-size: 0.74rem;
+font-weight: 600;
+padding: 4px 10px;
+border-radius: 8px;
+background: var(--syalma-primary-light);
+color: var(--syalma-primary);
+}
+
+.syalma_project_actions {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-top: 14px;
+border-top: 1px solid var(--syalma-border);
+}
+
+.syalma_project_link {
+background: none;
+border: none;
+padding: 0;
+color: var(--syalma-primary);
+font-weight: 700;
+font-size: 0.88rem;
+text-decoration: none;
+cursor: pointer;
+display: inline-flex;
+align-items: center;
+gap: 6px;
+transition: gap 0.2s ease;
+}
+
+.syalma_project_link:hover {
+gap: 9px;
+color: var(--syalma-accent);
+}
+
+.syalma_detail_btn {
+background: var(--syalma-section-alt);
+border: 1px solid var(--syalma-border);
+color: var(--syalma-dark);
+font-size: 0.8rem;
+font-weight: 600;
+padding: 6px 14px;
+border-radius: 8px;
+cursor: pointer;
+transition: all 0.2s ease;
+}
+
+.syalma_detail_btn:hover {
+border-color: var(--syalma-primary);
+color: var(--syalma-primary);
+}
+
+/* ================= G. TESTIMONIAL SECTION ================= */
+.syalma_testimonial_card {
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+border-radius: 20px;
+padding: 28px;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+transition: all 0.3s ease;
+box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+}
+
+.syalma_testimonial_card:hover {
+transform: translateY(-6px);
+border-color: var(--syalma-primary);
+box-shadow: var(--syalma-shadow);
+}
+
+.syalma_testi_top {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 16px;
+}
+
+.syalma_testi_rating {
+color: #F59E0B;
+font-size: 0.9rem;
+}
+
+.syalma_quote_icon {
+font-size: 1.5rem;
+color: var(--syalma-primary-light);
+}
+
+.syalma_testi_text {
+font-size: 0.94rem;
+color: var(--syalma-text);
+font-style: italic;
+margin-bottom: 22px;
+line-height: 1.65;
+}
+
+.syalma_testi_user {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.syalma_testi_avatar {
+width: 46px;
+height: 46px;
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-accent));
+color: #FFFFFF;
+border-radius: 14px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.1rem;
+flex-shrink: 0;
+}
+
+.syalma_testi_name {
+font-family: 'Outfit', sans-serif;
+font-size: 1rem;
+font-weight: 700;
+color: var(--syalma-dark);
+margin: 0 0 2px 0;
+}
+
+.syalma_testi_role {
+font-size: 0.8rem;
+color: var(--syalma-text);
+}
+
+/* ================= H. FOOTER ================= */
+#syalma_footer {
+background-color: #061214;
+color: #E2E8F0;
+padding: 56px 0 28px;
+border-top: 1px solid #132A2E;
+}
+
+.syalma_footer_grid {
+display: grid;
+grid-template-columns: 1.4fr 0.8fr 1fr;
+gap: 36px;
+padding-bottom: 36px;
+border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.syalma_footer_brand h3 {
+font-family: 'Outfit', sans-serif;
+font-size: 1.5rem;
+font-weight: 800;
+color: #FFFFFF;
+margin-bottom: 10px;
+}
+
+.syalma_footer_brand h3 span {
+color: #2DD4BF;
+}
+
+.syalma_footer_brand p {
+font-size: 0.9rem;
+color: #94A3B8;
+max-width: 340px;
+margin-bottom: 18px;
+}
+
+.syalma_footer_socials {
+display: flex;
+gap: 12px;
+}
+
+.syalma_footer_socials a {
+width: 38px;
+height: 38px;
+border-radius: 10px;
+background: rgba(255, 255, 255, 0.06);
+color: #FFFFFF;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+text-decoration: none;
+transition: all 0.25s ease;
+}
+
+.syalma_footer_socials a:hover {
+background: #0D9488;
+transform: translateY(-3px);
+}
+
+.syalma_footer_links h4,
+.syalma_footer_contacts h4 {
+font-family: 'Outfit', sans-serif;
+font-size: 1.05rem;
+font-weight: 700;
+color: #FFFFFF;
+margin-bottom: 14px;
+}
+
+.syalma_footer_links ul {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+.syalma_footer_links li {
+margin-bottom: 8px;
+}
+
+.syalma_footer_links a {
+color: #94A3B8;
+text-decoration: none;
+font-size: 0.9rem;
+transition: color 0.2s ease;
+}
+
+.syalma_footer_links a:hover {
+color: #2DD4BF;
+}
+
+.syalma_footer_contacts p {
+font-size: 0.9rem;
+color: #94A3B8;
+margin-bottom: 10px;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.syalma_footer_contacts i {
+color: #2DD4BF;
+width: 16px;
+}
+
+.syalma_footer_bottom {
+padding-top: 22px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 12px;
+font-size: 0.84rem;
+color: #94A3B8;
+}
+
+.syalma_footer_bottom p {
+margin: 0;
+}
+
+/* ================= MODALS & UTILITIES ================= */
+.syalma_modal_overlay {
+display: none;
+position: fixed;
+inset: 0;
+background: rgba(6, 18, 20, 0.72);
+z-index: 2000;
+align-items: center;
+justify-content: center;
+padding: 20px;
+backdrop-filter: blur(6px);
+}
+
+.syalma_modal_box {
+background: var(--syalma-card-bg);
+border: 1px solid var(--syalma-border);
+padding: 28px;
+border-radius: 20px;
+max-width: 480px;
+width: 100%;
+position: relative;
+box-shadow: 0 24px 48px rgba(0, 0, 0, 0.28);
+animation: syalmaPopIn 0.25s ease-out;
+}
+
+@keyframes syalmaPopIn {
+from { transform: scale(0.92); opacity: 0; }
+to { transform: scale(1); opacity: 1; }
+}
+
+.syalma_modal_close {
+position: absolute;
+top: 14px;
+right: 18px;
+background: none;
+border: none;
+font-size: 1.6rem;
+cursor: pointer;
+color: var(--syalma-text);
+}
+
+.syalma_modal_preview_banner {
+height: 110px;
+border-radius: 14px;
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-accent));
+display: flex;
+align-items: center;
+justify-content: center;
+color: #FFFFFF;
+font-size: 2.5rem;
+margin-bottom: 16px;
+}
+
+.syalma_modal_box h3 {
+color: var(--syalma-primary);
+margin-bottom: 8px;
+font-family: 'Outfit', sans-serif;
+font-size: 1.4rem;
+}
+
+.syalma_modal_box p {
+color: var(--syalma-text);
+font-size: 0.94rem;
+margin-bottom: 14px;
+}
+
+.syalma_modal_features {
+list-style: none;
+padding: 0;
+margin-bottom: 16px;
+font-size: 0.88rem;
+color: var(--syalma-dark);
+}
+
+.syalma_modal_features li {
+margin-bottom: 6px;
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+.syalma_modal_features li i {
+color: var(--syalma-primary);
+}
+
+.syalma_modal_tech {
+background: var(--syalma-section-alt);
+padding: 10px 14px;
+border-radius: 10px;
+font-size: 0.86rem;
+color: var(--syalma-dark);
+border: 1px solid var(--syalma-border);
+}
+
+.syalma_form_group {
+margin-bottom: 14px;
+}
+
+.syalma_form_group label {
+display: block;
+font-size: 0.85rem;
+font-weight: 600;
+margin-bottom: 6px;
+color: var(--syalma-dark);
+}
+
+.syalma_form_input {
+width: 100%;
+padding: 10px 14px;
+border-radius: 10px;
+border: 1px solid var(--syalma-border);
+background: var(--syalma-section-alt);
+color: var(--syalma-dark);
+font-family: inherit;
+font-size: 0.92rem;
+outline: none;
+}
+
+.syalma_form_input:focus {
+border-color: var(--syalma-primary);
+}
+
+#syalma_toast {
+position: fixed;
+bottom: 24px;
+left: 50%;
+transform: translateX(-50%) translateY(100px);
+background: linear-gradient(135deg, #0D9488, #059669);
+color: #FFFFFF;
+padding: 12px 22px;
+border-radius: 999px;
+font-size: 0.9rem;
+font-weight: 600;
+box-shadow: 0 10px 25px rgba(13, 148, 136, 0.35);
+z-index: 3000;
+opacity: 0;
+transition: all 0.35s ease;
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+#syalma_toast.syalma_toast_show {
+transform: translateX(-50%) translateY(0);
+opacity: 1;
+}
+
+.syalma_back_top {
+position: fixed;
+bottom: 24px;
+right: 24px;
+width: 44px;
+height: 44px;
+border-radius: 12px;
+background: linear-gradient(135deg, var(--syalma-primary), var(--syalma-accent));
+color: #FFFFFF;
+border: none;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.1rem;
+box-shadow: 0 8px 20px rgba(13, 148, 136, 0.35);
+opacity: 0;
+pointer-events: none;
+transform: translateY(15px);
+transition: all 0.3s ease;
+z-index: 999;
+}
+
+.syalma_back_top.syalma_visible {
+opacity: 1;
+pointer-events: auto;
+transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+.syalma_skills_grid {
+grid-template-columns: repeat(3, 1fr);
+}
+}
+
+@media (max-width: 900px) {
+.syalma_hero_grid,
+.syalma_about_grid,
+.syalma_detail_grid {
+grid-template-columns: 1fr;
+text-align: center;
+}
+
+.syalma_detail_grid {
+    text-align: left;
+}
+
+.syalma_hero_desc {
+    margin: 0 auto 26px;
+}
+
+.syalma_hero_buttons,
+.syalma_about_info {
+    justify-content: center;
+}
+
+.syalma_title_line {
+    margin: 10px auto 0;
+}
+
+.syalma_photo_card {
+    margin: 0 auto;
+}
+
+.syalma_skills_grid,
+.syalma_projects_grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.syalma_footer_grid {
+    grid-template-columns: 1fr;
+}
+
+
+
+}
+
+@media (max-width: 650px) {
+.syalma_hamburger {
+display: block;
+}
+
+#syalma_navbar {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: var(--syalma-card-bg);
+    border-bottom: 1px solid var(--syalma-border);
+    padding: 18px 24px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+#syalma_navbar.syalma_open {
+    display: block;
+}
+
+.syalma_menu {
+    flex-direction: column;
+    gap: 16px;
+}
+
+.syalma_hero_title {
+    font-size: 2.3rem;
+}
+
+.syalma_skills_grid,
+.syalma_projects_grid {
+    grid-template-columns: 1fr;
+}
+
+.syalma_detail_hero_card {
+    padding: 24px;
+}
+
+
+
+}
